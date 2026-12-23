@@ -2,36 +2,36 @@
   "packagingSchemaVersion": 2,
   "repository": "huangxd-/danmu_api",
   "ref": "main",
-  "commit": "a1ffa6ce27a54c758bafae743833a5cfcb759dfe",
-  "shortCommit": "a1ffa6ce27a5",
+  "commit": "bca3f18e91a599ab5c5eb5cde96f5360df43a6d4",
+  "shortCommit": "bca3f18e91a5",
   "policy": "auto-follow-upstream",
   "sourceModification": "none",
   "dependencyLockPolicy": "per-target-committed",
   "dependencyMode": "per-abi",
-  "releaseTag": "logvar-runtime-a1ffa6ce27a5",
-  "releaseUrl": "https://github.com/Stellher/demo-test/releases/tag/logvar-runtime-a1ffa6ce27a5",
-  "manifestSha256": "c0840f11a257d31c1ca6d13376a86c04f3403548f53c06f2d52da0bc69c9280b",
+  "releaseTag": "logvar-runtime-bca3f18e91a5",
+  "releaseUrl": "https://github.com/Stellher/demo-test/releases/tag/logvar-runtime-bca3f18e91a5",
+  "manifestSha256": "6b69acc962412ff212e5e869a6223313b7a058bf6d37e4ccbdbf822f323e8115",
   "artifacts": {
     "arm64-v8a": {
-      "file": "logvar-runtime-arm64-v8a-a1ffa6ce27a5.zip",
-      "sha256": "b9660d7ac71789681fdf11c720eaa1c5070ce48f3d80459591d2972d1792c025",
-      "bytes": 18466428,
-      "dependencyTreeSha256": "2aeaf420d6c4917e42b0f79916c039f88191a0ffa318f73a1543c6b6e6510e8d",
-      "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-a1ffa6ce27a5/logvar-runtime-arm64-v8a-a1ffa6ce27a5.zip"
+      "file": "logvar-runtime-arm64-v8a-bca3f18e91a5.zip",
+      "sha256": "9b768094b64c35d8cfe7311666aface5169b9dfb8ebb8611ba23f71e46126eb7",
+      "bytes": 17686341,
+      "dependencyTreeSha256": "dfab426621b1c5453072bae7a5efbba9286628175238c328df72a95adc970212",
+      "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-bca3f18e91a5/logvar-runtime-arm64-v8a-bca3f18e91a5.zip"
     },
     "armeabi-v7a": {
-      "file": "logvar-runtime-armeabi-v7a-a1ffa6ce27a5.zip",
-      "sha256": "8173eb839967ab8488a1f547ace6806f9091dbdfe98445fffc3ca91ac0803eb6",
-      "bytes": 17625122,
-      "dependencyTreeSha256": "2ddf0b9074b782280e74469829553b8af866c8fbafe6183c544987853a3075e2",
-      "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-a1ffa6ce27a5/logvar-runtime-armeabi-v7a-a1ffa6ce27a5.zip"
+      "file": "logvar-runtime-armeabi-v7a-bca3f18e91a5.zip",
+      "sha256": "dd3a0cb6027e0e4fde3c07ae7cb48f07ca6e58ed74efbcd6c2aab2cae14d0a79",
+      "bytes": 16845037,
+      "dependencyTreeSha256": "bf0afeb0bd7aea6964d85b3a92e7bfd1fcedcbdac03321c04386960851f0944c",
+      "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-bca3f18e91a5/logvar-runtime-armeabi-v7a-bca3f18e91a5.zip"
     },
     "x86_64": {
-      "file": "logvar-runtime-x86_64-a1ffa6ce27a5.zip",
-      "sha256": "e441327c5cc67e1424770b34a722b298ce006a4423664e70a55ed7f754d8021b",
-      "bytes": 17625123,
-      "dependencyTreeSha256": "b1a8318552bec00a82d441ec95da52d27f59902fd56a23c5211304825df1d532",
-      "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-a1ffa6ce27a5/logvar-runtime-x86_64-a1ffa6ce27a5.zip"
+      "file": "logvar-runtime-x86_64-bca3f18e91a5.zip",
+      "sha256": "36fa499f17f38c359bad9b3c911506f69fce1d947da82a585d4ddee9ccc1032a",
+      "bytes": 16845043,
+      "dependencyTreeSha256": "70f256c1d2fc180ff96a556148e71762fa3e9a0d5559cba4ca9a33f277c293b2",
+      "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-bca3f18e91a5/logvar-runtime-x86_64-bca3f18e91a5.zip"
     }
   },
   "windows": {
@@ -41,18 +41,18 @@
         "sha256": "a86cb14ec0afa7b1208e4c7055a9b6b84691aa084017614f0d41410d2e63acce",
         "bytes": 34955271,
         "version": "24.21.0",
-        "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-a1ffa6ce27a5/node-runtime-win-x86_64-24.21.0.zip"
+        "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-bca3f18e91a5/node-runtime-win-x86_64-24.21.0.zip"
       },
       "logvar": {
-        "file": "logvar-runtime-win-x86_64-a1ffa6ce27a5.zip",
-        "sha256": "69b8ed9aea26cdd9109cedccb6af68cea7a5e739e95f85ef3378e10aa30038eb",
-        "bytes": 18756926,
-        "dependencyTreeSha256": "2572f3a6bae31a98fd5a8458ef7b676f9edb57c5757f3d7e20811734229f2746",
-        "dependencyLockSha256": "b5704f2cbedab56aa984692547ca7698cf6ec4d99b50ba0c9180d75f7d5d3570",
+        "file": "logvar-runtime-win-x86_64-bca3f18e91a5.zip",
+        "sha256": "47351840777a3fd64fb75fff68e935b93731b6832453a2779ba5427b82e69376",
+        "bytes": 17976846,
+        "dependencyTreeSha256": "85dd6f6565507aa209090fe8cf4c92da903e119a0883cadc1692e323e5876582",
+        "dependencyLockSha256": "b4a81244d0beaf66f6454bef4eeb7018caa3ae59d2b5f772e69e5c60fd1d650a",
         "nativeFileCount": 1,
-        "version": "a1ffa6ce27a5",
-        "commit": "a1ffa6ce27a54c758bafae743833a5cfcb759dfe",
-        "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-a1ffa6ce27a5/logvar-runtime-win-x86_64-a1ffa6ce27a5.zip"
+        "version": "bca3f18e91a5",
+        "commit": "bca3f18e91a599ab5c5eb5cde96f5360df43a6d4",
+        "url": "https://github.com/Stellher/demo-test/releases/download/logvar-runtime-bca3f18e91a5/logvar-runtime-win-x86_64-bca3f18e91a5.zip"
       }
     }
   }
